@@ -1,0 +1,10 @@
+cache/
+replay/
+__pycache__/
+*.pyc
+.venv/
+*.zip
+new_result/
+data/
+city_annotations.json
+scores/city/
