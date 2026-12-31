@@ -1,7 +1,5 @@
 # Campus Stereo Drive
 
-道路两侧各停着一辆车，中间只剩 2 米。把其中一辆往前挪几米，能给接驳车腾出一条通道吗？
-
 在《走进机器视觉》课程项目中，我们用 SegFormer-B0 识别路面，用双目图像估计障碍物相对路面的高度，再从俯视图上判断车身能否沿着通道连续通过。整个过程在离线图像上完成。
 
 [方法总图](framework.pdf) · [道路实验结果](scores/kitti/summary.csv) · [30 张局部对照图](scores/kitti/examples) · [通道宽度测试](result/width.csv)
